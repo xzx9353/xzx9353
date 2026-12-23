@@ -15,9 +15,13 @@
 
 [功能截图](https://xzx9353.github.io/xzx01/java-ai.html) · [数字人演示](https://xzx9353.github.io/xzx01/java-ai.html#companion) · [测试条件与记录](https://xzx9353.github.io/xzx01/java-ai.html#bench)
 
+[![Java AI 按类别展示长期记忆及来源](https://xzx9353.github.io/xzx01/assets/java-ai/layers.jpg)](https://xzx9353.github.io/xzx01/assets/java-ai/layers.jpg)
+
 ### 蓝莓花朵与花苞计数
 
 在自建数据集上分别训练 YOLOv8-seg 和 Mask R-CNN，比较两种模型对单朵花和花苞的分割、计数表现。Mask R-CNN 的检测框 mAP@50 为 **0.872**，掩膜 mAP@50 为 **0.865**。
+
+[![蓝莓花朵与花苞的实例分割预测结果](https://xzx9353.github.io/xzx01/assets/yolo-seg-pred.jpg)](https://xzx9353.github.io/xzx01/assets/yolo-seg-pred.jpg)
 
 ### 个人简历与作品展示网站
 
@@ -43,6 +47,8 @@
 - **华为昇腾大模型应用**。参与国产算力环境中的模型部署与应用验证，参赛项目获二等奖。
 - **AI 平台定制与本地部署**。基于 Dify、MaxKB 调整界面与功能，用 Ollama、Xinference 部署模型，并开展领域微调实验。
 
+[![实时数字人交互界面与功能菜单](https://xzx9353.github.io/xzx01/assets/digital-human-arch-poster.jpg)](https://xzx9353.github.io/xzx01/assets/digital-human-arch-poster.jpg)
+
 ## 原型与开源项目实践
 
 | 项目 | 实践内容 |
@@ -53,5 +59,7 @@
 | 语音合成评测 | 对比多种 TTS 模型的合成效果，为数字人助手选择发声方案。 |
 | Cascadia PLM 二次开发 | 在现有 PLM 系统上调整本地化页面路由，整理部署与恢复文档。 |
 | LobeHub 部署实践 | 使用开源项目的 Vercel 模板初始化智能体工作空间。 |
+
+[![左侧为自然语言绘图指令，右侧为 CAD 绘图结果](https://xzx9353.github.io/xzx01/assets/cad-mcp.jpg)](https://xzx9353.github.io/xzx01/assets/cad-mcp.jpg)
 
 这里只展示项目功能和公开演示。企业项目省略内部实现、业务数据和源代码。
